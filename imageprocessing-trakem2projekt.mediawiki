@@ -1,6 +1,6 @@
 == TrakEM2 for 3D surface reconstruction ==
 
-'''Getting started''': {{:imageprocessing:fiji_note.pdf|Chiharu's note on Fiji/TrakEM2 }} 
+'''Getting started''': fiji_note.pdf|Chiharu's note on Fiji/TrakEM2 
 
 '''Detailed instructions''':
 
