@@ -10,3 +10,9 @@ Windows:
 * Reboot computer.
 * Download imodalign script from [[http://www.evolution.uni-bonn.de/mitarbeiter/bquast/software]].
 * Put script in the same folder as data or at least on the same disk drive. Run imodalign script.
+Linux:
+* Install Perl with modules Image::Exif-tool, Tk with package manager (or from source).
+* Install ImageMagick.
+* Download and install [IMOD](http://bio3d.colorado.edu/imod/download.html).
+* Download imodalign script from [[http://www.evolution.uni-bonn.de/mitarbeiter/bquast/software]].
+* Make imodalign script executable and run from command line.
