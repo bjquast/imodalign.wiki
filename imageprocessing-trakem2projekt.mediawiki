@@ -58,7 +58,7 @@ in memory and the others are loaded on demand (i. e. a virtual stack).
 The stack must be imported into TrakEM2 by right clicking into the black 
 canvas area and choosing '''Import->Import stack'''. In the following dialog 
 fields the given options should be accepted.
-When an ''imod_transformations.txt'' file was written with [[/|imodalign]] the transformations can be applied by using the ''affinehashfill3.py'' script that is packed with imodalign. To do so, it is important to keep the images, the ''imod_transformations.txt'' file, and the TrakEM2 project in the same folder where the images where originally aligned with imodalign. The ''affinehashfill3.py'' script is opened in Fiji ImageJ by selecting '''File->New->Script''' from the Menu. The ''affinehashfill3.py'' must be loaded via the '''Menu->Open'''-dialog in the newly opened script editor. Within the ''affinehashfill3.py'' the path to the imod_transformations.txt file must be adopted:
+When an ''imod_transformations.txt'' file was written with [[|imodalign]] the transformations can be applied by using the ''affinehashfill3.py'' script that is packed with imodalign. To do so, it is important to keep the images, the ''imod_transformations.txt'' file, and the TrakEM2 project in the same folder where the images where originally aligned with imodalign. The ''affinehashfill3.py'' script is opened in Fiji ImageJ by selecting '''File->New->Script''' from the Menu. The ''affinehashfill3.py'' must be loaded via the '''Menu->Open'''-dialog in the newly opened script editor. Within the ''affinehashfill3.py'' the path to the imod_transformations.txt file must be adopted:
 
 update the path in:
 
