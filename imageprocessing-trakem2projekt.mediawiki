@@ -37,7 +37,7 @@ segments (Z-space), and options for the currently selected tool (Tool
 options). Other tabs are not mentioned here. Several actions can be selected 
 by right clicking into the black canvas area or on the left list field. To cite 
 the TrakEM2 manual page: 
-[[http://www.ini.uzh.ch/~acardona/trakem2_manual.html|Whenclueless:right-
+[[http://www.ini.uzh.ch/~acardona/trakem2_manual.html|When clueless:right-
 click is your friend!]]
 
 === Loading an image stack into Trakem2 ===
