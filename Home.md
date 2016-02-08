@@ -16,8 +16,10 @@ Linux:
 * Download and install [IMOD](http://bio3d.colorado.edu/imod/download.html).
 * Download imodalign script from http://www.evolution.uni-bonn.de/mitarbeiter/bquast/software.
 * Make imodalign script executable and run from command line.
+
 ##Usage
 The steps needed for an alignment or image registration can be achieved by following imodaligns graphical user interface sections from left to right and from top to bottom within each section
+
 ###First section: load data
 In the file dialog all image files must be selected used for registration must be selected. When the images are loaded the indicator field under the **open *.tif files button** changes to green. If the images are to small for subsequent steps or parts of an image are cut off the downscaling factor or width and height can be adjusted manually. All images must than be reloaded by using the **reload images with given size** button. (In most cases such problems become obious after an initial alignment is done and the midas program is started in the second section, see below).
 
