@@ -1,13 +1,13 @@
 == Image registration with imodalign ==
 
-This software is only a small User Interface for the image alignment programs of the great [http:''bio3d.colorado.edu/imod/ IMOD] package. Thanks to David Mastronade, Rick Gaudette, Sue Held, Jim Kremer, Quanren Xiong, and John Heumann as well as the funding institutions for making IMOD available.[http:''bio3d.colorado.edu/imod/COPYRIGHT.txt IMOD copyright notice].
+This software is only a small User Interface for the image alignment programs of the great [http://bio3d.colorado.edu/imod/ IMOD] package. Thanks to David Mastronade, Rick Gaudette, Sue Held, Jim Kremer, Quanren Xiong, and John Heumann as well as the funding institutions for making IMOD available.[http://bio3d.colorado.edu/imod/COPYRIGHT.txt IMOD copyright notice].
 
 ==== Installation ====
 
 Windows:
 - Download and install [http://bio3d.colorado.edu/imod/download.html IMOD]. Install it with python and psutil as described on the IMOD-Download page.
-- After Python / IMOD installation download and install [http:''www.imagemagick.org/script/binary-releases.php imagemagick], [http:''strawberryperl.com/ strawberry perl].
-- Install the perl modules: '''Image::ExifTool''' and '''Tk''' by using the '''CPAN Client''' that comes with Strawberry perl. Enter<pre>install ExifTool</pre> into the CPAN Client command line, wait until installation is finished, enter<pre>install Tk</pre> wait and enjoy the widget test during Tk installation. 
+- After Python / IMOD installation download and install [http://www.imagemagick.org/script/binary-releases.php imagemagick], [http://strawberryperl.com/ strawberry perl].
+- Install the perl modules: '''Image::ExifTool''' and '''Tk''' by using the '''CPAN Client''' that comes with Strawberry perl. Enter ''install ExifTool'', into the CPAN Client command line, wait until installation is finished, enter ''install Tk'', wait and enjoy the widget test during Tk installation. 
 - Reboot computer.
 - Download imodalign script from [http://www.evolution.uni-bonn.de/mitarbeiter/bquast/software].
 - Put script in the same folder as data or at least on the same disk drive. Run imodalign script.
@@ -93,7 +93,7 @@ After all calculations are done the imodalign_tmp directory can be removed from 
 
 ==== See also ====
 
-David Mastronade has developed a similar user interface for [http:''bio3d.colorado.edu/imod/doc/serialalign.html serial section alignment]. It is part of the [http:''bio3d.colorado.edu/imod/doc/etomoTutorial.html#TOP eTomo program] and supports warping and all features of the IMOD alignment programs. Unfortunately it lacks a downscaling of the data before putting them into the mrc stack and thus is remarkably slower than imodalign that works on downscaled data, maybe for the price of lower accuracy.    
+David Mastronade has developed a similar user interface for [http://bio3d.colorado.edu/imod/doc/serialalign.html serial section alignment]. It is part of the [http://bio3d.colorado.edu/imod/doc/etomoTutorial.html#TOP eTomo program] and supports warping and all features of the IMOD alignment programs. Unfortunately it lacks a downscaling of the data before putting them into the mrc stack and thus is remarkably slower than imodalign that works on downscaled data, maybe for the price of lower accuracy.    
 
 
 
