@@ -47,8 +47,8 @@ ImageJ main program and than importing them into the TrakEM2 module.
 
 ==== Loading images with the ImageJ main window ====
 Select '''Menu->Import->Image Sequence'''. Select '''one''' of the image files in 
-the file selection dialog and press '''OK'''. In the newly opened **Sequence 
-Options dialog''' select '''Use virtual stack**. This is very important because 
+the file selection dialog and press '''OK'''. In the newly opened '''Sequence 
+Options''' dialog select '''Use virtual stack'''. This is very important because 
 otherwise the import into TrakEM2 will not work. One can also restrict the 
 chosen files by inserting a text into the '''File name contains''' field that must 
 be part of the file names. After pressing OK a stack is loaded with one image 
