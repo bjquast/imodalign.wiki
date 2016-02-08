@@ -28,8 +28,8 @@ moved to another location (the project data are stored in a separate sub-
 folder and do not interfere with other files in the folder).
 
 In addition to the Fiji ImageJ main program two other windows are opened after 
-folder selection: the TrakEM2 '''project window''' and a large black **canvas 
-window**. In the left part of the canvas window one will find a tool box, a set 
+folder selection: the TrakEM2 '''project window''' and a large black '''canvas 
+window'''. In the left part of the canvas window one will find a tool box, a set 
 of tabs, an empty list field, and at the bottom a navigator window. Depending 
 on the selected tab the empty list field will later on show the images in a 
 layer (Patches), sliders for changing layer opacity (Layers), the drawn 
