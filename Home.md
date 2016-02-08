@@ -10,6 +10,7 @@ Windows:
 * Reboot computer.
 * Download imodalign script from http://www.evolution.uni-bonn.de/mitarbeiter/bquast/software.
 * Put script in the same folder as data or at least on the same disk drive. Run imodalign script.
+
 Linux:
 * Install Perl with modules Image::Exif-tool, Tk with package manager (or from source).
 * Install ImageMagick.
